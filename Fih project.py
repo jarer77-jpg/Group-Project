@@ -47,7 +47,6 @@ print("Merge",mergeP(OG_List))
 random.shuffle(OG_List)
 print("Scrambled List 3",OG_List)
 n = len(OG_List)
-print(n)
 for i in range(n-1):
   for j in range(n-i-1):
     if OG_List[j] > OG_List[j+1]:
